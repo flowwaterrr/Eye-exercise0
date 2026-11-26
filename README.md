@@ -2,6 +2,8 @@
 
 **A 60-second eye-relaxation game for Hong Kong secondary students — between classes, no setup.**
 
+Started 25 Nov 2026.
+
 ![GenHack 2026](https://img.shields.io/badge/GenHack-2026-blue)
 ![Track: Healthcare](https://img.shields.io/badge/track-Healthcare-green)
 ![HTML + JS](https://img.shields.io/badge/built_with-HTML%20%2B%20JavaScript-orange)
@@ -29,9 +31,10 @@ Open `index.html` in a browser. No install, no account, no camera.
 
 Hong Kong secondary school is one 6-year system, Forms 1–6, ages 12–18.
 
-- ~18% of 6-year-olds have myopia, ~62% at age 12 — Dept. of Health, Student Health Service
+- ~18% of 6-year-olds have myopia, ~62% at age 12 — Dept. of Health, Student Health Service (rounded figures; precise figures 18.3% / 61.5% from Lam et al., PolyU, 2012, data from 2005–2010 — older data)
 - 53.8% of Primary Six students wore glasses; secondary students 63% (2023–24) — Legislative Council, 22 Oct 2025
-- Rule: rest 20–30 seconds after every 20–30 minutes of screen use; 30–40–50 cm distances — Dept. of Health, 21 Aug 2025
+- 20-20-20 rule, blink frequently, 30-40-50 distances (computer 50 cm, tablet 40 cm, smartphone 30 cm) — Dept. of Health press release, 21 Aug 2025
+- Rest 20–30 seconds after every 20–30 minutes of screen use — Dept. of Health, Student Health Service Myopia page (revised June 2022)
 
 Nobody teaches students what to do in those 20–30 seconds. This is that 60 seconds.
 
@@ -41,7 +44,7 @@ Nobody teaches students what to do in those 20–30 seconds. This is that 60 sec
 
 HTML · CSS · JavaScript · Web Audio · localStorage. No backend.
 
-AI tools: Muse (Ren).
+AI tools: Muse.
 
 ## Sources
 
