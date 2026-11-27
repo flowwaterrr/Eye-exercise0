@@ -19,6 +19,8 @@ Started 25 Nov 2026.
 
 No instructions to read first. Tap START, play 60 seconds, tear the ticket for your score.
 
+Before the 3-question quiz, students pick their class, e.g. 4A / 6C — in Hong Kong, Forms 1–6, classes A–D are streamed by academic performance.
+
 ## Open it
 
 Open `index.html` in a browser. No install, no account, no camera.
